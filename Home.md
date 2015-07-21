@@ -20,7 +20,7 @@ When player executes short action TimeMachine collects all available action prod
 
 When player executes phase action TimeMachine collects all available action producers and executes short actions until nobody returns more short actions. Then TimeMachine requests one phase action from each action producer and executes it. And as the last step action producers notified about next phase start.
 
-# Action producer
+# Actions producer
 
 Game has ShortActionsProducerComponent and PhaseActionsProducerComponent. These components store reference to the actual action producer (classes derived from ShortActionsProducer and PhaseActionsProducer).
 
